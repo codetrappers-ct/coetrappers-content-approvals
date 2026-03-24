@@ -1,0 +1,14 @@
+{
+  "name": "coetrappers/coetrappers-content-approvals",
+  "description": "Starter editorial workflow plugin with approval states and review metadata.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Coetrappers\\\\CoetrappersContentApprovals\\\\": "includes/"
+    }
+  }
+}
