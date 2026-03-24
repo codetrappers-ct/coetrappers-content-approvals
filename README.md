@@ -1,12 +1,12 @@
-# Coetrappers Content Approvals
+# Codetrappers Content Approvals
 
-`coetrappers-content-approvals` is a wordpress plugin for the Coetrappers project set.
+`codetrappers-content-approvals` is a wordpress plugin for the Codetrappers project set.
 Starter editorial workflow plugin with approval states and review metadata.
 The codebase is scaffolded to be a clean starting point, not a complete production feature.
 
 ## Project Summary
 
-- Slug: `coetrappers-content-approvals`
+- Slug: `codetrappers-content-approvals`
 - Type: WordPress plugin
 - Focus: editorial, workflow, content
 
@@ -32,8 +32,8 @@ The codebase is scaffolded to be a clean starting point, not a complete producti
 
 ## How To Extend It
 
-- Activate `coetrappers-content-approvals` from the Plugins screen.
-- Use `coetrappers-content-approvals.php` as the primary bootstrap file for extension work.
+- Activate `codetrappers-content-approvals` from the Plugins screen.
+- Use `codetrappers-content-approvals.php` as the primary bootstrap file for extension work.
 - Keep feature logic inside dedicated classes rather than expanding the root file.
 
 ## Development Notes

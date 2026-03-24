@@ -1,12 +1,12 @@
 <?php
-namespace Coetrappers\CoetrappersContentApprovals;
+namespace Codetrappers\CodetrappersContentApprovals;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-class CoetrappersContentApprovalsPlugin {
-	const OPTION_KEY = 'coetrappers-content-approvals_settings';
+class CodetrappersContentApprovalsPlugin {
+	const OPTION_KEY = 'codetrappers-content-approvals_settings';
 
 	public function boot() {
 		add_action( 'init', array( $this, 'register_post_meta' ) );
@@ -17,7 +17,7 @@ class CoetrappersContentApprovalsPlugin {
 	public function register_post_meta() {
 		register_post_meta(
 			'',
-			'_coetrappers-content-approvals_status',
+			'_codetrappers-content-approvals_status',
 			array(
 				'show_in_rest'      => true,
 				'single'            => true,
@@ -63,7 +63,7 @@ class CoetrappersContentApprovalsPlugin {
 
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 
-		if ( ! $screen || 'settings_page_coetrappers-content-approvals' === $screen->id ) {
+		if ( ! $screen || 'settings_page_codetrappers-content-approvals' === $screen->id ) {
 			return;
 		}
 
@@ -75,7 +75,7 @@ class CoetrappersContentApprovalsPlugin {
 
 		printf(
 			'<div class="notice notice-info"><p>%s</p></div>',
-			esc_html__( 'Coetrappers Content Approvals starter is active. Extend the bootstrap logic in includes/class-coetrappers-content-approvals.php.', 'coetrappers-content-approvals' )
+			esc_html__( 'Codetrappers Content Approvals starter is active. Extend the bootstrap logic in includes/class-codetrappers-content-approvals.php.', 'codetrappers-content-approvals' )
 		);
 	}
 }
